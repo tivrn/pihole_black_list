@@ -1,0 +1,9 @@
+# tinkoff
+0.0.0.0 mobile-bank.cdn-tinkoff.ru
+
+# PHILIPS Android SMART TV
+0.0.0.0 authorize.nettvservices.com
+0.0.0.0 deviceportal.nettvservices.com
+0.0.0.0 sasprod.nettvservices.com
+0.0.0.0 firmware.nettvservices.com
+0.0.0.0 nettvservices.com
